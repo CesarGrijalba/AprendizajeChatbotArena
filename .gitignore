@@ -1,0 +1,22 @@
+﻿# Entornos Python
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno - NO subir API Keys
+backend/.env
+.env
+
+# Base de datos local y archivos cargados
+backend/data/
+*.db
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+*.log
